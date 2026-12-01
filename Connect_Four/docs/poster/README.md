@@ -1,26 +1,9 @@
-# Poster - Connect Four AI
+# Poster tổng kết Connect Four AI – Nhóm 26
 
-## Cau hoi
+[Xem poster tổng kết (PDF)](Poster_Connect_Four_AI_Nhom26.pdf)
 
-Heuristic co tao duoc baseline dang tin cay truoc tac tu Random trong Connect
-Four 7x6 khong?
+Poster tóm tắt cách nhóm xây dựng và đánh giá sáu tác tử trên bàn cờ Connect Four 7 × 6: Random, Heuristic, Alpha-Beta, MCTS, CNN Policy và DQN. Sơ đồ kiến trúc trình bày game engine, các tác tử và giao diện Terminal/Pygame.
 
-## Phuong phap
+Phần thực nghiệm trình bày 4.500 ván đấu qua hai cấu hình, kết quả xếp hạng và các thí nghiệm về tìm kiếm, CNN và DQN. MCTS và Alpha-Beta dẫn đầu về điểm toàn giải trong cả hai cấu hình đã thử.
 
-Engine bitboard duoc doi chieu voi engine dang mang. Heuristic uu tien thang
-ngay, chan mot de doa thang, tranh mo nuoc thang cho doi thu va sau do dung ham
-diem vi tri. Neu doi thu co hai de doa thang dong thoi, the co duoc danh dau la
-thua bat buoc thay vi gia vo chan thanh cong.
-
-## Ket qua pilot
-
-| Van | Thang | Hoa | Thua | Score |
-|---:|---:|---:|---:|---:|
-| 200 | 198 | 0 | 2 | 0.99 |
-
-Nguon: `k1-heuristic-random-20261109T061032Z-s0`.
-
-## Gioi han
-
-Chua co du ket qua de so sanh Alpha-Beta, MCTS, NN hoac DQN. Khong ngoai suy
-score pilot nay thanh ket luan tong quat.
+Xem hướng dẫn chạy demo, cấu hình giải đấu và đường dẫn đến dữ liệu tại [README của dự án](../../README.md).
