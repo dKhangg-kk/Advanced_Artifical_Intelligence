@@ -2,11 +2,13 @@
 
 [← Về README môn học](../README.md)
 
-Đồ án cuối kỳ học phần **Trí tuệ nhân tạo nâng cao**, thực hiện bởi nhóm 4 sinh viên. Phạm vi dự án gồm trò chơi Connect Four cùng **6 tác tử AI cấp 1–6**, giao diện người–máy/máy–máy và hệ thống đánh giá đối kháng.
+Nhóm 26 xây dựng trò chơi Connect Four 7 × 6 cho đồ án cuối kỳ học phần **Trí tuệ nhân tạo nâng cao**. Người chơi có thể đấu với AI hoặc xem hai tác tử đấu với nhau trên giao diện Pygame.
 
-**Trạng thái: Đang phát triển.**
+Nhóm đã đánh giá **6 tác tử** (Random, Heuristic, Alpha-Beta, MCTS, CNN Policy và DQN) qua **4.500 ván đấu vòng tròn**. Trong đó, 3.000 ván dùng cấu hình mặc định và 1.500 ván dùng cấu hình giới hạn thời gian tìm kiếm của Alpha-Beta và MCTS ở mức 0,2 giây/nước. MCTS và Alpha-Beta có điểm toàn giải cao nhất trong cả hai cấu hình.
 
-### Trạng thái đã kiểm chứng (13/11/2026)
+[Xem poster tổng kết (PDF)](docs/poster/Poster_Connect_Four_AI_Nhom26.pdf) · [Xem video demo](video%20demo.mp4)
+
+### Kiểm thử và các mốc thực nghiệm
 
 - Engine bitboard và `ReferenceGame` đã có kiểm thử chéo.
 - Random, Heuristic, Alpha-Beta và MCTS có test tự động.
@@ -14,7 +16,7 @@
   không được mô tả là chặn thành công.
 - Đã bổ sung `connect_four.solver.ExactSolver` để đo vị trí nhỏ/tàn cuộc; solver
   dùng negamax, alpha-beta và bảng chuyển vị, không tham gia giải đấu.
-- Pilot thật hiện có: 200 ván, 198 thắng, 0 hòa, 2 thua, score 0,99. Nguồn:
+- Trong thử nghiệm ban đầu trước Random, Heuristic chơi 200 ván, 198 thắng, 0 hòa, 2 thua, score 0,99. Nguồn:
   `k1-heuristic-random-20261109T061032Z-s0` trong `results/logs/`.
 - Cập nhật 20/11/2026 (phần của Như Ý): DQN cấp 6 đã huấn luyện và đóng băng
   (`checkpoints/level6_dqn/final.pt`, 18/11); giải đấu đủ 6 tác tử đã chạy ở hai chế
